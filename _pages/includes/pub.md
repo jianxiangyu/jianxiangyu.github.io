@@ -69,6 +69,10 @@
 
 <div class="text-list" markdown="1">
 
+
+- `WSDM 2027` [Improving Graph Out-of-distribution Generalization Beyond Causality](https://arxiv.org/abs/2407.10204), <br>
+Can Xu, Yao Cheng, **Jianxiang Yu**, Haosen Wang, Jingsong Lv, Yao Liu, Xiang Li
+
 - `EMNLP 2026` [Skill0.5: Joint Skill Internalization and Utilization for Out-of-Distribution Generalization in Agentic Reinforcement Learning](https://arxiv.org/abs/2605.28424), <br>
 Jiapeng Zhu, **Jianxiang Yu**, Yibo Zhao, Chengcheng Han, Qi GU, Xunliang Cai, Xiang Li, Weining Qian.
 
