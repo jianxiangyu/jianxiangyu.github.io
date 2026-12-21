@@ -4,7 +4,7 @@
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div>
 <img src='../../images/publications/role_gad.png' alt="sym" width="98%"></div></div>
 <div class='paper-box-text' markdown="1">
-[Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization]() &nbsp; 
+[Role-GAD: Role-Aware Graph Anomaly Detection via Dual-Codebook Vector Quantization](https://arxiv.org/abs/2612.30929) &nbsp; 
 \\
 **Jianxiang Yu\***, Bochen Lin\*, Shaofeng Hu, Lin Qi, Weijun Zeng, Huang Lu, Hailong Li, Jiacheng Ma, Xiang Li.
 - A role-aware framework for graph anomaly detection via dual-codebook vector quantization. ⚙️
